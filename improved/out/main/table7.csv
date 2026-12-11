@@ -1,0 +1,14 @@
+sector,firms,exposed,share_exposed,RM,EM,NEI
+Information,27,19,0.7037,13,14,0.9286
+Transportation and Warehousing,31,21,0.6774,13,17,0.7647
+Professional and Business Services,144,92,0.6389,49,70,0.7
+Health Care and Social Assistance,35,22,0.6286,11,19,0.5789
+Other Services Except Government,39,24,0.6154,17,15,1.1333
+Construction,46,28,0.6087,13,25,0.52
+Leisure and Hospitality,23,14,0.6087,9,9,1.0
+Real Estate and Rental and Leasing,63,38,0.6032,27,23,1.1739
+Finance and Insurance,113,68,0.6018,45,49,0.9184
+Manufacturing,100,60,0.6,29,51,0.5686
+Retail and Wholesale Trade,74,42,0.5676,25,33,0.7576
+Mining and Utilities,22,11,0.5,8,11,0.7273
+Educational Services,22,9,0.4091,5,7,0.7143

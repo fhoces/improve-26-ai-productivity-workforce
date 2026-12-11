@@ -1,0 +1,2 @@
+Parser gate: 185 aggregates of the dashboard recounted from per-response records; 0 differ.
+PASSED

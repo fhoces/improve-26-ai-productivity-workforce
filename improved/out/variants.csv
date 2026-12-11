@@ -1,0 +1,6 @@
+variant,description,office_admin_nei,inside_band,n_groups,groups
+count-both,"footnote 18 off, a group named both ways counted in both",1.4248,False,9,Office and Administrative Support;Transportation and Material Moving;Business and Financial;Computer and Information Technology;Legal;Production;Sales;Management;Architecture and Engineering
+drop,a group named both ways dropped from both,1.5926,False,8,Office and Administrative Support;Legal;Computer and Information Technology;Business and Financial;Production;Sales;Architecture and Engineering;Management
+panel,the 143 responses hidden on the dashboard (non-numeric ids) excluded,2.0,True,7,Office and Administrative Support;Business and Financial;Computer and Information Technology;Legal;Production;Sales;Management
+panel_countboth,hidden responses excluded and footnote 18 off,1.4157,False,7,Office and Administrative Support;Business and Financial;Computer and Information Technology;Legal;Production;Sales;Management
+threshold_before,threshold counted before the footnote 18 rule,1.9877,True,9,Office and Administrative Support;Transportation and Material Moving;Business and Financial;Computer and Information Technology;Legal;Production;Sales;Management;Architecture and Engineering

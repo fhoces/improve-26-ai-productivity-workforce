@@ -1,0 +1,2 @@
+file	address	date	sha256	bytes	note
+CFO_Survey_AI_Dashboard.html	https://people.duke.edu/~jgraham/CFO_Survey_AI_Dashboard.html	2026-12-10	4fd21c196664a21109569a51a70917eb2aa3598d2c9059e4e72d46dc003cf40f	1104711	fetched by script (curl, no browser identity); identical to the copy saved on 2026-11-17 on the project disk (same sha256)

@@ -1,0 +1,43 @@
+Checks of the improvement of row 26 (Negative Exposure Index), run on the authors' dashboard file
+Default run: all 743 responses, footnote 18 rule (a group named as replaced and enhanced counts as replaced), at least 20 mentions after the rule, Table 7 index at firm level.
+Parser gate: 185 aggregates of the dashboard recounted from per-response records; 0 differ. PASSED
+
+Table 6 (printed: PDF page 28), ours against printed
+  Office and Administrative Support: ours 1.988 (RM 161, EM 81, mentions 242) printed 2.025, difference -1.8 percent  MAIN OUTPUT: band 1.944 to 2.106 and above 1: MATCH
+  Business and Financial: ours 0.786 (RM 132, EM 168, mentions 300) printed 0.829, difference -5.2 percent  reported, no band
+  Computer and Information Technology: ours 0.560 (RM 28, EM 50, mentions 78) printed 0.596, difference -6.0 percent  reported, no band
+  Legal: ours 0.500 (RM 17, EM 34, mentions 51) printed 0.471, difference +6.2 percent  reported, no band
+  Production: ours 0.300 (RM 12, EM 40, mentions 52) printed 0.308, difference -2.6 percent  reported, no band
+  Sales: ours 0.277 (RM 28, EM 101, mentions 129) printed 0.298, difference -7.0 percent  reported, no band
+  Management: ours 0.130 (RM 12, EM 92, mentions 104) printed 0.138, difference -5.5 percent  reported, no band
+  Architecture and Engineering: ours 0.100 (RM 2, EM 20, mentions 22) printed 0.100, difference +0.0 percent  reported, no band
+  Not printed: Transportation and Material Moving: ours 1.500 (RM 12, EM 8, mentions 20), passes the threshold of at least 20 by 0
+  Main output: ours 1.9877 against 2.025, -1.84 percent: MATCH under the brief's rule (within 4 percent in levels, same direction).
+  Plan's added conditions (to confirm): same eight groups pass the threshold: no (ours 9 groups); the printed eight in printed order once any extra group is set aside: yes.
+
+Table 6 variants (diagnostics, not targets): Office and Administrative Support, number of groups passing, printed eight in order
+  count-both (footnote 18 off, a group named both ways counted in both): 1.425, outside the band; 9 groups; printed eight in order: order yes, set differs
+  drop (a group named both ways dropped from both): 1.593, outside the band; 8 groups; printed eight in order: no
+  panel (the 143 responses hidden on the dashboard (non-numeric ids) excluded): 2.000, inside the band; 7 groups; printed eight in order: no
+  panel_countboth (hidden responses excluded and footnote 18 off): 1.416, outside the band; 7 groups; printed eight in order: no
+  threshold_before (threshold counted before the footnote 18 rule): 1.988, inside the band; 9 groups; printed eight in order: order yes, set differs
+
+Table 7 (printed: PDF page 31), ours against printed: share of firms exposed; index (firm level, default)
+  Information: share ours 0.704 (19 of 27) printed 0.704 equal at 3 decimals; index ours 0.929 printed 0.929 equal at 3 decimals; index at pair level 0.607
+  Transportation and Warehousing: share ours 0.677 (21 of 31) printed 0.677 equal at 3 decimals; index ours 0.765 printed 0.765 equal at 3 decimals; index at pair level 0.583
+  Professional and Business Services: share ours 0.639 (92 of 144) printed 0.636 differs; index ours 0.700 printed 0.731 differs; index at pair level 0.600
+  Health Care and Social Assistance: share ours 0.629 (22 of 35) printed 0.625 differs; index ours 0.579 printed 0.688 differs; index at pair level 0.444
+  Other Services Except Government: share ours 0.615 (24 of 39) printed 0.622 differs; index ours 1.133 printed 1.308 differs; index at pair level 0.641
+  Construction: share ours 0.609 (28 of 46) printed 0.609 equal at 3 decimals; index ours 0.520 printed 0.520 equal at 3 decimals; index at pair level 0.333
+  Leisure and Hospitality: share ours 0.609 (14 of 23) printed 0.609 equal at 3 decimals; index ours 1.000 printed 1.000 equal at 3 decimals; index at pair level 1.267
+  Real Estate and Rental and Leasing: share ours 0.603 (38 of 63) printed 0.603 equal at 3 decimals; index ours 1.174 printed 1.227 differs; index at pair level 1.484
+  Manufacturing: share ours 0.600 (60 of 100) printed 0.596 differs; index ours 0.569 printed 0.580 differs; index at pair level 0.587
+  Finance and Insurance: share ours 0.602 (68 of 113) printed 0.582 differs; index ours 0.918 printed 1.100 differs; index at pair level 0.778
+  Retail and Wholesale Trade: share ours 0.568 (42 of 74) printed 0.575 differs; index ours 0.758 printed 0.758 equal at 3 decimals; index at pair level 0.754
+  Mining and Utilities: share ours 0.500 (11 of 22) printed 0.524 differs; index ours 0.727 printed 0.800 differs; index at pair level 0.688
+  Educational Services: share ours 0.409 (9 of 22) printed 0.409 equal at 3 decimals; index ours 0.714 printed 0.714 equal at 3 decimals; index at pair level 0.900
+  Equal at three decimals: share 6 of 13, index 6 of 13. Table 7 carries no level.
+
+Firm counts (diagnostics, never tuned): printed 278 firms with a replacement and 536 with an enhancement (TXT lines 1793 to 1794).
+  Ours: 264 firms with a replaced SOC group, 391 with an enhanced SOC group.
+  The dashboard's flag no_replacement is false for 278 responses (equal to the printed 278); 536 not found (firms with any enhanced job or task: 500). Unexplained.

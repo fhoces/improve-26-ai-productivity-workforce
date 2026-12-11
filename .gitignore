@@ -1,0 +1,4 @@
+improved/inputs/*.html
+*.pdf
+*.zip
+__pycache__/
